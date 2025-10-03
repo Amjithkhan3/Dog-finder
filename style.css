@@ -1,0 +1,75 @@
+
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .card {
+      width: 520px;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      color: #fff;
+    }
+
+    h2 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    select.form-select {
+      border-radius: 25px;
+      padding: 10px;
+      border: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      font-size: 1rem;
+    }
+
+    .btn-custom {
+      background: linear-gradient(45deg, #ff6f61, #ff9068);
+      border: none;
+      border-radius: 30px;
+      padding: 12px 20px;
+      font-size: 1.1rem;
+      color: #fff;
+      margin-top: 10px;
+      transition: 0.3s;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .btn-custom:hover {
+      background: linear-gradient(45deg, #ff9068, #ff6f61);
+      transform: scale(1.05);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 15px;
+      margin-top: 20px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+
+    .breed-name {
+      margin-top: 15px;
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #fff;
+      text-transform: capitalize;
+    }
+  
